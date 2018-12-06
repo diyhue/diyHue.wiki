@@ -12,7 +12,7 @@ A lot of Wi-Fi lights from the market are ESP8266 based and can be used very eas
 All lights are two way synchronized so any change made by 3rd party device will also be added to the bridge emulator on the first request to each light group. By default any light that become unreachable will be marked as unreachable and will be displayed as off. This is because lot of people still use classic light switches.
 
 ## Light GUI
-<img src="https://github.com/diyhue/diyHue/raw/master/Images/lightGUI.png" alt="LightGUI" width="360" height="640" />
+<img src="https://github.com/diyhue/diyHue.github.io/raw/master/assets/images/lightGUI.png" alt="LightGUI" width="360" height="640" />
 
 All lights have an internal web GUI that can be accesses with any browser and offers the following options:
  - Turn the light on/off
@@ -30,13 +30,13 @@ We currently have two custom PCBs designed that use Wemos D1 minis as their main
 ### Neopixels
 Before compiling the code, you must set the `lightsCount` and `pixelCount` variables. `lightsCount` is the number of virtual lights to create from your NeoPixel strip. `pixelCount` is the number of NeoPixel LED's per light. `transitionLeds ` variable represent the number of leds used for smooth transition from current light to nearby lights. I recommend to use at last 3 lights, one light at every 20 - 50 LED's so you can enjoy the Hue scenes and Hue Entertainment. The data pin of the LED's must be connected to RX pin of the ESP8266 board. Make sure to disconnect this when uploading or it will fail.
 
-<img src="https://github.com/diyhue/diyHue/raw/master/Images/strip_wiring_to_wemos_d1_mini.jpg" alt="neopixel_wiring" width="490" height="277" />
+<img src="https://github.com/diyhue/diyHue.github.io/raw/master/assets/images/strip_wiring_to_wemos_d1_mini.jpg" alt="neopixel_wiring" width="490" height="277" />
 
 ### Generic lights
 If your device is factory ESP8266 based, then you must specify the pins used in that devices before compiling the code. If you don't know what pins are used or what color is controlled on a pin then try random pins with OTA firmware upgrades until you find the correct pins.  
 I recommend using the MiLight FUT15 bulbs converted to ESP-12S because of it's high brightness and good color reproduction.
 
-<img src="https://github.com/diyhue/diyHue/raw/master/Images/MiLight_RGB_CCT_converted_to_ESP-12S.jpg" alt="MiLight FUT15" width="367" height="353" />
+<img src="https://github.com/diyhue/diyHue.github.io/raw/master/assets/images/MiLight_RGB_CCT_converted_to_ESP-12S.jpg" alt="MiLight FUT15" width="367" height="353" />
 
 ## Connecting the lights to a Wi-Fi network
 All the lights are using [WiFiManager](https://github.com/tzapu/WiFiManager) and on power on it will broadcast for the first 2 minutes with the SSID set in `light_name` variable (default `Hue .....`). Connect to this network with you phone or computer and browse to [http://192.168.4.1](http://192.168.4.1). Modern computers/phones popup automatically the configuration window. From here you can choose the SSID of the network you would like the light to connect to and enter its password. After the light is present on your network open the official Hue application and scan for new lights. In case no lights are found, check if the nmap package is installed. Note: The app will often say no lights found but the lights will then appear a few seconds after this notification. So be patient! 

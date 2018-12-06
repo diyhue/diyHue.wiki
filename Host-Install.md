@@ -8,7 +8,7 @@ Once complete, diyHue is installed and running. It will also automatically start
 
 `sudo systemctl [start/stop/restart] hue-emulator.service`
 #### Manual install
- - Download or clone the mirror with git (recommended) `git clone https://github.com/mariusmotea/diyHue.git`
+ - Download or clone the mirror with git (recommended) `git clone https://github.com/diyhue/diyHue.git`
  - Install nmap package for lights autodiscover `sudo apt install nmap`. On windows nmap utility is missing and the lights must be added manually in configuration witch is not simple.
  - Create startup systemd file based on the following example:  
 ```sudo nano /lib/systemd/system/hue-emulator.service```  

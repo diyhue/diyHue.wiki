@@ -9,6 +9,8 @@ Currently we have two installation methods. You can install it directly on the h
 
 [Docker Install](https://github.com/diyhue/diyHue/wiki/Docker-Install)
 
+[OpenWrt Install](https://github.com/diyhue/diyHue/wiki/OpenWrt-Install)
+
 
 ## Configuration
 ### Pairing diyHue with the Hue app

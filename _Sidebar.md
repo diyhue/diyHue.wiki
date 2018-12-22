@@ -6,6 +6,8 @@
 
 [Docker Install](https://github.com/diyhue/diyHue/wiki/Docker-Install)
 
+[OpenWrt Install]https://github.com/diyhue/diyHue/wiki/OpenWrt-Install
+
 # Lights
 [DIY Lights](https://github.com/diyhue/diyHue/wiki/DIY-Lights)
 

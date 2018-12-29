@@ -1,4 +1,4 @@
-The Raspbee module is used with Deconz, the software dedicated for this module that provides an API similar to the Hue API
+The Raspbee module is used with Deconz (renamed in Phoscon), the software dedicated for this module that provides an API similar to the Hue API
 
 ### ZigBee devices with built in support
 * All type of lights supported by Deconz (maybe all)
@@ -18,7 +18,7 @@ The Raspbee module is used with Deconz, the software dedicated for this module t
 ```
  - Start the Deconz service, browse to `http://{hue emulator ip}:8080` and add all zigbee devices. This is done by clicking "Open network" in settings and then reset the devices. Don't configure any device in Deconz.
  - Start Hue Emulator (you should see in the logs the import of all zigbee devices)
- - Click "Unlock Gateway" in the Deconz settings to allow hue emulator to register, then open http://{hue emulator ip}/deconz to automatically register the bridge emulator with Deconz. In order to configure IKEA switches you must first configure the rooms
+ - Click "Unlock Gateway" in the Deconz ("Authenticate app" in Phoscon) settings to allow hue emulator to register, then open http://{hue emulator ip}/deconz to automatically register the bridge emulator with Deconz. In order to configure IKEA switches you must first configure the rooms
 
 ## Sensors and switches configuration
  - Tradfri Motion Sensors will be added as Hue Motion Sensors and must be configured from the Hue application. With the original rules in place it will work like a Hue Motion Sensor (ex: dim the light with 30 second before turning off)

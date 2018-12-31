@@ -23,6 +23,8 @@ Yes! diyHue talks to your genuine Hue bridge to control Phillips Hue bulbs.
 In order to connect with diyHue, you need to pair the APP with the Bridge Emulator.
 Press Activate Button of diyHue found here `http://{IP_ADDRESS}/hue/linkbutton` with default credentials `Hue:Hue`
 
+For further Info see [Getting Started Page](https://github.com/diyhue/diyHue/wiki/Getting-started)
+
 ## My Phillips TV detects diyHue Bridge but i am unable establish a connection
 Follow the instructions for pairing. In addition it can help to disconnect your `Internet` for a short period to make sure the TV performs a local Network search instead of using remote API of Phillips.
 

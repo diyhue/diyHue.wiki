@@ -16,7 +16,7 @@ The following can be controlled with an ESP8266 or ESP32:
 * On/Off plugs/lights (up to 6 lights for every esp8266)
 * On/Off 433Mhz devices (multiple devices for every esp8266)
 
-## Do I need a Phillips Hue Bridge to control Hue bulbs with diyHue?
+## Do I need a Phillips Hue Bridge to control genuine Phillips Hue bulbs with diyHue?
 Yes! diyHue talks to your genuine Hue bridge to control Phillips Hue bulbs.
 
 ## diyHue Bridge is detected but i can´t connect to it!

@@ -19,9 +19,12 @@ The following can be controlled with an ESP8266 or ESP32:
 ## Do I need a Phillips Hue Bridge to control genuine Phillips Hue bulbs with diyHue?
 Yes! diyHue talks to your genuine Hue bridge to control Phillips Hue bulbs.
 
-## diyHue Bridge is detected but i can´t connect to it!
+## Unable to Connect - diyHue Bridge is detected but i can´t pair!
 In order to connect with diyHue, you need to pair the APP with the Bridge Emulator.
 Press Activate Button of diyHue found here `http://{IP_ADDRESS}/hue/linkbutton` with default credentials `Hue:Hue`
+
+## My Phillips TV detects diyHue Bridge but i am unable establish a connection
+Follow the instructions for pairing. In addition it can help to disconnect your `Internet` for a short period to make sure the TV performs a local Network search instead of using remote API of Phillips.
 
 ## What do I need to use IKEA Tradfri devices?
 IKEA Tradfri bulbs can be controlled when paired with an IKEA hub. If you wish to use IKEA switches then you must use the Raspbee module. This will enable you to control both the IKEA lights and switches without an IKEA hub.
